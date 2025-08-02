@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advanced Tic-Tac-Toe</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-gray-900 text-white min-h-screen flex items-center justify-center">
+  <div class="text-center">
+    <h1 class="text-4xl font-bold mb-6">🎮 Tic-Tac-Toe</h1>
+    
+    <div id="scoreBoard" class="flex justify-center mb-4 space-x-4 text-lg">
+      <div>X Wins: <span id="xWins">0</span></div>
+      <div>O Wins: <span id="oWins">0</span></div>
+      <div>Draws: <span id="draws">0</span></div>
+    </div>
+
+    <div id="board" class="grid grid-cols-3 gap-2 w-72 mx-auto"></div>
+
+    <p id="status" class="mt-4 text-xl font-semibold"></p>
+
+    <button
+      onclick="resetGame()"
+      class="mt-6 px-6 py-2 bg-blue-600 hover:bg-blue-700 rounded-lg transition"
+    >
+      Reset Game
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
